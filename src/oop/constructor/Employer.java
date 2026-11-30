@@ -9,11 +9,12 @@ public class Employer {
     private int salary;
     private int age;
 
-    Employer(){
+    public Employer(){
         System.out.println("Zero Parameterized constructor");
 
     }
-    Employer(String name, int salary){
+
+    public Employer(String name, int salary){
         this.name = name;
         this.salary = salary;
         System.out.println("Salry and name given with parameterized constructor");

@@ -5,6 +5,11 @@ import java.util.HashMap;
 import java.util.Map;
 import java.util.Scanner;
 
+public static void main(){
+GuesserGamer guesserGamer = new GuesserGamer();
+//Player.Umpire umpire = new Player.Umpire();
+}
+
 class GuesserGamer {
     private int randomNumber;
         public void generateRandomNum(){
@@ -13,83 +18,91 @@ class GuesserGamer {
         }
     }
 
-class Player{
+class Player {
     private String name;
     private int score;
     private int guess;
 //    Map<String, Object> Details = new HashMap<>();
 
-    public Player(String name){
+    public Player(String name) {
         this.score = 0;
         this.name = name;
 //        Details.put("Name",name);
     }
 
-    public void guessNum(){
+    public void guessNum() {
         Scanner collect = new Scanner(System.in);
 //        System.out.println("welcome to the guessing game");
         System.out.println("Guess a number from 1-100");
         int number = collect.nextInt();
-        while (collect.hasNextInt()){
+        while (collect.hasNextInt()) {
             this.guess = collect.nextInt();
         }
-          System.out.print("invalid number pl number");
+        System.out.print("invalid number pl number");
         collect.next();
-        }
+    }
 
-        public String getName(){
+    public String getName() {
         return name;
-        }
+    }
 
-        public int getScore(){
+    public int getScore() {
         return score;
-        }
+    }
 
-        public int getGuess(){
+    public int getGuess() {
         return guess;
-        }
+    }
 
-class Umpire{
+    static class Umpire {
         private int numFromGuesser;
         private Player player1;
         private Player player2;
 
-        public void Umpire(Player player1){
+        public void Umpire(Player player1) {
             this.player1 = player1;
         }
 
-        public Umpire(Player player2){
+        public Umpire(Player player2) {
             this.player2 = player2;
         }
 
-        public void collectNumFromGuesser(GuesserGamer guesser){
+        public void collectNumFromGuesser(GuesserGamer guesser) {
             this.numFromGuesser = numFromGuesser;
         }
 
-        public void collectGuessesFromPlayer(Scanner collect){
-            player1.guessNum(Scanner collect);
+        public void collectGuessesFromPlayer() {
+            Scanner scanner = new Scanner(System.in);
+            player1.guessNum();
+            int num = scanner.nextInt();
             player2.guessNum();
-
+            int num2 = scanner.nextInt();
         }
 
+        public void compare() {
+            int player1Guess = player1.getGuess();
+            int player2Guess = player2.getGuess();
+            if (player1Guess == player2Guess) {
+                System.out.println("Both are correct");
+//            } else if (player1Guess == guess) {
+//                System.out.println("Player1 is right");
+////                player1.score++
+//            } else if (player2Guess == guess) {
+//                System.out.println("Player2 is right");
+//            }
 
 
-
-
-}
-
-
-
-
+            }
+        }
 //        class Guesser{
 //        private int secretNumber;
 //
 //
 //
 //        }
-
-
+    }
 }
+
 
 //
 //    public int playerGuessedNum(){
