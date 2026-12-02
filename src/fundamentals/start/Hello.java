@@ -1,6 +1,6 @@
-//package fundamentals.start;
-//
-//public class Hello {
+package fundamentals.start;
+
+public class Hello {
 //    static void main(){
 //        arrayNumber();
 //    }
@@ -15,6 +15,6 @@
 //        }
 //
 //    }
-//
-//
-//}
+
+
+}

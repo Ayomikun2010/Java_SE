@@ -8,4 +8,6 @@ public class Notification {
     private String channel;
     private String deliveryStatus;
     private String createdAt;
+
+//    public
 }
