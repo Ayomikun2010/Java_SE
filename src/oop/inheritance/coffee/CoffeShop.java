@@ -1,6 +1,6 @@
-package oop.inheritance;
+package oop.inheritance.coffee;
 
-public class CoffeShop implements Shop{
+public class CoffeShop implements Shop {
 
     private Stock stock;
     private Student student;
@@ -37,20 +37,20 @@ public class CoffeShop implements Shop{
         this.student = student;
 
         CoffeShop coffeeShop;
-        int stockQty = coffeeShop.getStockQuantity();
-        double stockPrc = coffeeShop.getPrice();
+//        int stockQty = coffeeShop.getStockQuantity();
+//        double stockPrc = coffeeShop.getPrice();
+//
+//        if(stockQty < 1) {
+//            System.out.println("We are out of coffee");
+//        } else {
+//            stock.getStockQuantity();
+//        }
 
-        if(stockQty < 1) {
-            System.out.println("We are out of coffee");
-        } else {
-            stock.getStockQuantity();
-        }
-
-        if(stockPrc == ){
-
-            System.out.println("Thank you for buying from here");
-        } else {
-            System.out.println("Inadequate funds");
-        }
+//        if(stockPrc == ){
+//
+//            System.out.println("Thank you for buying from here");
+//        } else {
+//            System.out.println("Inadequate funds");
+//        }
     }
 }

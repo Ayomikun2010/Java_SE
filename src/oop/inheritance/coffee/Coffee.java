@@ -1,4 +1,4 @@
-package oop.inheritance;
+package oop.inheritance.coffee;
 
 public class Coffee {
     private String coffeeName;
