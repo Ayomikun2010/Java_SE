@@ -9,7 +9,6 @@ public class Patient extends Human {
         this.getName();
         this.symptoms = symptoms;
 //        headacheAndFever
-
     }
 
     public String getSymptoms() {
